@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mousumi Seed</title>
+    <meta name="claude:search" content="A cinematic scrolling website for a seed brand called Mousumi Seed. Scrolling brings the sun up over a misty field, then walks between maize, rice, mustard, tomato, eggplant and chilli plants, follows 3D maize seeds falling from a pair of opening hands into the soil, dives underground where roots grow and a maize shoot opens its leaves, grows into a ripe golden field as night falls, and ends with a turning ring of crops where every crop brings its own season, with sample data. English and Bangla." />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Mousumi Seed. A new dawn in every seed." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mousumi Seed" />
+    <meta property="og:description" content="A new dawn in every seed. Scroll from sunrise to harvest." />
+    <meta property="og:image" content="%SITE_URL%/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#071713" />
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <noscript><style>.loading { display: none; }</style></noscript>
+  </head>
+  <body>
+    <div class="loading" aria-hidden="true"><div><img src="./images/mark-light.png" width="202" height="192" alt="" /><img src="./images/mark-light.png" width="202" height="192" alt="" /></div></div>
+
+    <header class="bar">
+      <a class="mark" href="#top" aria-label="Mousumi Seed"><img src="./images/mark-light.png" width="202" height="192" alt="" /></a>
+      <nav>
+        <a href="#crops" data-t="navCrops">Crops</a>
+        <a href="#contact" data-t="navContact">Contact</a>
+        <button id="sound" type="button" aria-label="Turn sound on">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5V5.5L7.5 9.5z" fill="currentColor"/><path class="on" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="M16 10l4.5 4.5M20.5 10L16 14.5"/></svg>
+        </button>
+        <button id="lang" type="button" lang="bn">বাংলা</button>
+      </nav>
+    </header>
+
+    <nav class="chapters" aria-label="Chapters"></nav>
+
+    <main id="top">
+      <section class="dawn" aria-labelledby="brand">
+        <div class="stage">
+          <canvas class="back" aria-hidden="true"></canvas>
+          <div class="title">
+            <h1 id="brand" data-t="brand">Mousumi Seed</h1>
+            <p data-t="slogan">A new dawn in every seed.</p>
+          </div>
+          <canvas class="front" aria-hidden="true"></canvas>
+          <div class="veil"></div>
+          <p class="line" data-t="line">Every harvest starts with one good seed.</p>
+          <!-- Scene 2 plays on the same stage, so there is never a cut. -->
+          <picture class="fall-back" aria-hidden="true">
+            <source media="(max-aspect-ratio: 9/10)" srcset="./images/fall-back-tall.webp" />
+            <img src="./images/fall-back-wide.webp" alt="" />
+          </picture>
+          <p class="fall-one" data-t="fallOne">First, the seed.</p>
+          <canvas class="seeds" aria-hidden="true"></canvas>
+          <p class="fall-two" data-t="fallTwo">Then, the soil.</p>
+          <!-- Scene 3: under the ground -->
+          <canvas class="ground" aria-hidden="true"></canvas>
+          <p class="sprout-one" data-t="sproutOne">Down, the roots.</p>
+          <p class="sprout-two" data-t="sproutTwo">Up, the light.</p>
+          <!-- Scene 4: the field grows up and the day ends -->
+          <canvas class="evening" aria-hidden="true"></canvas>
+          <p class="harvest-line" data-t="harvest">Then, the harvest.</p>
+          <div class="fall-end"></div>
+          <p class="cue" data-t="cue">Scroll to bring up the sun</p>
+        </div>
+      </section>
+
+      <section class="words" aria-label="Good to know">
+        <div class="words-stage">
+          <div class="words-panel"><img src="./images/seasons/spring.webp" alt="" loading="lazy" /><p data-words="wordsOne">Choose for the season.</p></div>
+          <div class="words-panel"><img src="./images/words-seeds.webp" alt="" loading="lazy" /><p data-words="wordsTwo">Keep the seed dry.</p></div>
+          <div class="words-panel"><img src="./images/soil-seeds.webp" alt="" loading="lazy" /><p data-words="wordsThree">Sow on time.</p></div>
+        </div>
+      </section>
+
+      <section class="seasons" id="crops" aria-label="Crops">
+        <div class="season-skies" aria-hidden="true"></div>
+        <canvas class="season-air" aria-hidden="true"></canvas>
+        <h2 class="season-name"><span></span></h2>
+        <div class="ring"></div>
+        <div class="season-low">
+          <div class="season-info">
+            <p class="season-label"></p>
+            <p class="season-about"></p>
+            <a class="button" href="#contact" data-t="ask" hidden>Ask for a seed</a>
+          </div>
+          <div class="season-nav">
+            <button type="button" data-step="-1"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+            <button type="button" data-step="1"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="season-facts"><dl></dl><p class="sample" data-t="sample">Sample data</p></div>
+        </div>
+      </section>
+
+      <section class="finale" id="contact">
+        <picture aria-hidden="true">
+          <source media="(max-aspect-ratio: 9/10)" srcset="./images/sunrise-tall.webp" />
+          <img src="./images/sunrise-wide.webp" alt="" loading="lazy" />
+        </picture>
+        <div class="finale-words">
+          <img src="./images/logo-light.png" width="552" height="480" alt="Mousumi Seed" loading="lazy" />
+          <p class="finale-line" data-words="finale">A new dawn in every seed.</p>
+          <div class="finale-links"></div>
+          <p class="sample" data-t="sampleContact">Sample contact details</p>
+        </div>
+        <p class="finale-foot" data-t="footer">Mousumi Seed is a portfolio project. Crop figures on this site are sample data.</p>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
