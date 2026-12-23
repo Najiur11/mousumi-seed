@@ -1,7 +1,9 @@
 {
   "name": "mousumi-seed",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "A cinematic scrolling website for a seed brand, from sunrise to harvest, in English and Bangla.",
+  "author": "Md Najiur Rahman Pramanick Rana",
   "type": "module",
   "scripts": {
     "dev": "vite",
