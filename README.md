@@ -9,9 +9,7 @@
   <strong>One scroll takes you from sunrise to harvest, in English and Bangla.</strong>
 </p>
 
-<!-- After publishing, put your address here and remove the arrows around this line:
-<p align="center"><a href="https://YOUR-ADDRESS.vercel.app"><strong>Open the live site</strong></a></p>
--->
+<p align="center"><a href="https://mousumi-seed.vercel.app"><strong>Open the live site</strong></a></p>
 
 <p align="center">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />

@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "A cinematic scrolling website for a seed brand, from sunrise to harvest, in English and Bangla.",
+  "homepage": "https://mousumi-seed.vercel.app",
   "author": "Md Najiur Rahman Pramanick Rana",
   "type": "module",
   "scripts": {
