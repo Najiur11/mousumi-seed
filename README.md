@@ -2,7 +2,7 @@
   <img src="docs/preview.webp" width="100%" alt="Scrolling through the site: sunrise over a field, hands dropping seed, roots growing, the harvest at night, then a turning ring of crops" />
 </p>
 
-<h1 align="center">Mousumi Seed · মৌসুমি সীড</h1>
+<h1 align="center">Mousumi Seed</h1>
 
 <p align="center">
   A cinematic scrolling website for a seed brand, set in rural Bangladesh.<br />
@@ -40,9 +40,9 @@
 | <img src="docs/crops-winter.jpg" alt="Mustard in front of a foggy winter field" /> | <img src="docs/crops-spring.jpg" alt="Maize in front of a spring landscape with red flowers" /> |
 | Mustard brings winter fog. | Maize brings spring and falling petals. |
 
-### On a phone, in Bangla
+### On a phone
 
-<img src="docs/phone.jpg" alt="Four phone screens in Bangla: the title, the hands, the roots and rice" />
+<img src="docs/phone.jpg" alt="Four phone screens: the title, the hands, the roots and rice" />
 
 ## What it does
 
@@ -110,14 +110,14 @@ npm run dev
 
 </details>
 
-## Adding a crop · নতুন ফসল যোগ করা
+## Adding a crop
 
-1. পেছন কাটা (transparent) গাছের ছবি `public/images/seasons` ফোল্ডারে রাখুন, যেমন `plant-potato.webp` আর ফোনের জন্য `plant-potato-small.webp`।
-2. `src/data/crops.ts` খুলুন।
-3. যেকোনো ফসলের পুরো `{ ... }` অংশ কপি করে "More seeds" অংশের আগে পেস্ট করুন।
-4. `id`, নাম, ঋতু, ছবি আর তথ্য বদলে দিন। `plant: 'potato'` লিখলেই ছবিটা আসবে, `sky` হলো পেছনের ঋতুর ছবি।
-5. আসল তথ্য হলে `sample: false` লিখুন, "নমুনা তথ্য" লেখাটা উঠে যাবে।
-6. ভোরের দৃশ্যেও গাছটা দেখাতে চাইলে `src/data/field.ts`-এ একটা লাইন যোগ করুন। এর ছবি থাকে `public/images/crops`-এ, `potato.webp` আর `potato-small.webp`।
+1. Put a cut-out picture of the plant with a transparent background in `public/images/seasons`, for example `plant-potato.webp`, and a smaller `plant-potato-small.webp` for phones.
+2. Open `src/data/crops.ts`.
+3. Copy one whole `{ ... }` block and paste it before the "More seeds" block.
+4. Change the `id`, names, season and facts. `plant: 'potato'` picks the picture, and `sky` picks the season behind it.
+5. Set `sample: false` when the figures are real, and the "Sample data" label goes away.
+6. To show the plant in the sunrise scene too, add a line to `src/data/field.ts`. Its pictures are `potato.webp` and `potato-small.webp` in `public/images/crops`.
 
 ## Pictures
 
